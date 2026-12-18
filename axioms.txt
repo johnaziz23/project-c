@@ -1,3 +1,5 @@
+'ProjectC.Annulus.conjecture_4_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectC.Annulus.half_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Cover.nearest_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Cover.project_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Cover.vertical_line' depends on axioms: [propext, Classical.choice, Quot.sound]
