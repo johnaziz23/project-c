@@ -20,6 +20,7 @@
 'ProjectC.Profiles.normalized_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Profiles.scaling' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Profiles.symmetric_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectC.Residues.A381803' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Resonance.index_3' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Resonance.index_4' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Resonance.index_5' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -27,3 +28,4 @@
 'ProjectC.Resonance.index_two' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Rotation.sign_of_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ProjectC.Rotation.strict_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectC.Triangular.A401860' depends on axioms: [propext, Classical.choice, Quot.sound]

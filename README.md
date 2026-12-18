@@ -1,4 +1,16 @@
-# Project C · A proof of Rainio’s Conjecture 4.3
+# Project C · Three conjectures verified in Lean
+
+18 December 2026 · AI-assisted proofs · Lean 4.28.0 and Mathlib 4.28.0
+
+| Source | Result | Proof | Formal statement |
+|---|---|---|---|
+| Rainio, Conjecture 4.3 | Strict decrease of the ordered annulus supremum, extended to a half-turn | [Geometry](Rainio.md) | [Lean](ProjectC/Rainio.lean#L76) |
+| OEIS A381803 | A missing residue for every integer that is neither squarefree nor a prime power | [Residues](Sequences.md#a381803--a-missing-residue) | [Lean](ProjectC/Radical.lean) |
+| OEIS A401860 | Four infinite progressions where neither square–triangular pairing works | [Progressions](Sequences.md#a401860--four-progressions-of-failures) | [Lean](ProjectC/Triangular.lean) |
+
+One conjecture comes from a journal article and two from OEIS entries. The [number theory proofs and source snapshots](Sequences.md) include the earlier modular observations for A401860. See [CheckOEIS.lean](CheckOEIS.lean) for equivalent arithmetic checks. Priority has not been independently established.
+
+## Rainio’s Conjecture 4.3
 
 [**Lean theorem**](ProjectC/Rainio.lean#L76) · [**Reader’s statement**](CheckRainio.lean) · [**Proof in ordinary mathematics**](Rainio.md) · [**Original conjecture**](https://doi.org/10.1007/s40627-022-00092-5)
 
