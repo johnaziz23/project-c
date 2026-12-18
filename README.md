@@ -8,9 +8,19 @@ Project C uses AI to identify open mathematical problems and develop proofs. Thi
 
 As two points rotate inside an annulus, how does the largest cross-ratio change? Oona Rainio’s Conjecture 4.3 asks whether it decreases through a quarter-turn. We prove **strict decrease through a half-turn** for the specified order of the two boundary circles.
 
-The key is to reflect the points twice. Equality at both steps would force an outer boundary point to lie on two different lines through the centre of rotation. Their only intersection lies strictly inside the circle.
+The proof compares two rotations using different lines of reflection. Equality at both steps would force an outer boundary point to lie on two different lines through the centre of rotation. Their only intersection lies strictly inside the circle.
 
-We found no earlier proof in our [priority review](PRIORITY.md). We welcome references and independent checks of the formal statement.
+## Two questions about digits
+
+**Can six consecutive integers each be divisible by their Chung–Graham digit sum?** No. Five is the sharp maximum. Two equal digit sums just two positions apart force a common divisor of 2. The proof shows how this restriction rules out every possible six-term run.
+
+[Read the proof](Chung.md) · [Lean theorem](ProjectC/Chung.lean#L214) · [Check the digit rule](CheckDigits.lean) · [OEIS A381585](https://oeis.org/A381585)
+
+**Does every positive integer coprime to 5 have a multiple that collapses to 1 by halving even blocks of digits?** Yes. Appending either 12 or 28 preserves the ability to reach 1. The difference of 16 lets us reach every residue modulo any integer coprime to 10.
+
+[Read the proof](Halving.md) · [Lean theorem](ProjectC/Halving.lean#L119) · [OEIS A389141](https://oeis.org/A389141)
+
+Our [priority review](PRIORITY.md) on 18 December 2026 found no earlier solution to these three problems. We welcome earlier references and independent checks of the formal statements.
 
 ## Two OEIS proofs with earlier solutions
 

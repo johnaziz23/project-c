@@ -16,5 +16,6 @@ fi
 grep "depends on axioms:" "$report" | sed "s/^.*'ProjectC\./'ProjectC./" | LC_ALL=C sort | diff -u axioms.txt -
 lake env lean CheckRainio.lean
 lake env lean CheckOEIS.lean
+lake env lean CheckDigits.lean
 lake env leanchecker --verbose ProjectC
 echo "Project C kernel replay and axiom audit passed."

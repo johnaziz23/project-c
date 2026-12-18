@@ -10,6 +10,15 @@ Lean checks the formal statements. Historical priority requires separate evidenc
 
 We found no earlier proof of the ordered annulus comparison. We searched by author, title, conjecture number, DOI and mathematical terms including annulus rotation, cross-ratio and Möbius metric. We reviewed web and preprint search results, [OpenAlex citations](https://openalex.org/W3159376935), GitHub commits and issues, and Zenodo results. Coverage is incomplete, particularly for recent, unindexed or unpublished work. Priority remains unconfirmed.
 
+## OEIS A381585 and A389141
+
+Both entries ask explicit questions. We found no earlier answer to either in the sources we searched. Historical priority remains unconfirmed.
+
+* **[A381585](Chung.md)** asks about six consecutive terms of A381581. Amiram Eldar already gave a run of five. Our contribution is the upper bound.
+* **[A389141](Halving.md)** asks whether every positive integer outside the multiples of 5 has a multiple that reaches 1 under the moves of A389140. We answer this existence question. The entry also contains separate predictions about minimal multipliers, which we leave open.
+
+The linked proofs include dated source material from the OEIS repository. We checked the entries and searched for the sequence numbers and related terms on the web and in GitHub commits and issues. We also searched GitHub repository descriptions and READMEs, OpenAlex and Zenodo by sequence number. A proof stated without an OEIS identifier could easily escape these searches.
+
 ## OEIS A381803 and A401860
 
 Our earlier description missed two public proofs that predate [our 18 December commit](https://github.com/johnaziz23/project-c/commit/385cffa668a3bf5c3fd71070c2dbbd922c463e8d). We withdraw any claim of first solution for either result.

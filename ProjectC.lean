@@ -13,3 +13,5 @@ import ProjectC.Spheres
 import ProjectC.Rainio
 import ProjectC.Radical
 import ProjectC.Triangular
+import ProjectC.Chung
+import ProjectC.Halving
