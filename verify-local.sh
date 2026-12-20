@@ -19,3 +19,4 @@ lake env lean CheckOEIS.lean
 lake env lean CheckDigits.lean
 lake env leanchecker --verbose ProjectC
 echo "Project C kernel replay and axiom audit passed."
+sh Trio/check.sh
