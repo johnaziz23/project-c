@@ -19,11 +19,11 @@ Both entries ask explicit questions. We found no earlier answer to either in the
 
 The linked proofs include dated source material from the OEIS repository. We checked the entries and searched for the sequence numbers and related terms on the web and in GitHub commits and issues. We also searched GitHub repository descriptions and READMEs, OpenAlex and Zenodo by sequence number. A proof stated without an OEIS identifier could easily escape these searches.
 
-## OEIS A381803 and A401860
+## Removed proofs · A381803 and A401860
 
 Our earlier description missed two public proofs that predate [our 18 December commit](https://github.com/johnaziz23/project-c/commit/385cffa668a3bf5c3fd71070c2dbbd922c463e8d). We withdraw any claim of first solution for either result.
 
 * **A381803.** On 14 December, [michaelreaton’s prime-support project](https://github.com/michaelreaton/lean-proofs/tree/8ff52ab0a66220665a952c56221bdc9fbbf6feca/prime-support) gave the same missing residue, $n-p$, with a Lean formalization.
 * **A401860.** On 2 December, [dumbjack’s Lean proof](https://github.com/dumbjack/oeis-a401860-proof/tree/8bf883f9f347a9296e862f0f825838c0483c7be8) covered the four residue classes used here and a fifth, $48$ modulo $49$.
 
-We compared the earlier public statements with our results. The verification scripts here check Project C’s files only. The earlier dates establish prior work without identifying who first solved either problem.
+We compared the earlier public statements with our results. We removed these two formalizations from the collection on 20 December 2026. The earlier dates establish prior work without identifying who first solved either problem.

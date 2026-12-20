@@ -31,15 +31,6 @@ The proof compares two rotations using different lines of reflection. Equality a
 
 Our [priority review](PRIORITY.md) on 18 December 2026 found no earlier solution to the Rainio, A381585 and A389141 questions. We welcome earlier references and independent checks of the formal statements.
 
-## Two OEIS proofs with earlier solutions
-
-| Problem | Result | Verification |
-|---|---|---|
-| [A381803](https://oeis.org/A381803) | An explicit missing residue for integers that are neither squarefree nor prime powers | [Lean](ProjectC/Radical.lean#L50) |
-| [A401860](https://oeis.org/A401860) | Four infinite progressions on which both square and triangular number tests fail | [Lean](ProjectC/Triangular.lean#L57) |
-
-[Read both proofs and prior work](Sequences.md) · [Check the statements](CheckOEIS.lean)
-
 ## Run the checks
 
 With Git and [Elan](https://github.com/leanprover/elan) installed, run these commands from the repository root.

@@ -11,7 +11,5 @@ import ProjectC.Index5
 import ProjectC.Index6
 import ProjectC.Spheres
 import ProjectC.Rainio
-import ProjectC.Radical
-import ProjectC.Triangular
 import ProjectC.Chung
 import ProjectC.Halving
