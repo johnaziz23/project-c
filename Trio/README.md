@@ -1,4 +1,4 @@
-# Three questions from the OEIS
+# Two questions from the OEIS
 
 Lean 4.28.0 proofs, 20 December 2026. Run `sh check.sh` in this directory with the pinned Lean toolchain installed. Only core Lean is needed. The script checks the sources, prints the theorem dependencies and runs leanchecker from a fresh temporary directory for compiled files.
 
@@ -10,14 +10,6 @@ For any t ≥ 1 set m = 2^t + 2 and k = 2^m + 1 − m. Then **a(2^k) = 2**. The 
 
 The trick is to index positions j by their distance i = 2^k − 1 − j from the last k-bit integer. Then wt(j) = k − wt(i). Tracking the deficit m − wt(a(j)) bounds it between 0 and wt(i) for i ≥ 4, strictly positive when wt(i) ≥ 2. These bounds force the final few steps, ending with a(2^k − 1) = 2^m. Both summands in the next step therefore have weight one. See [the family and unboundedness proofs](Binary.lean#L149).
 
-## [A316312](https://oeis.org/A316312) · Appending two zeros
-
-Let S(k) sum decimal digit sums from 0 through k−1. Including zero changes nothing. In each block 10j through 10j+9, the prefix contributes ten times its digit sum and the last digits contribute 45. Applying S(10k) = 10S(k) + 45k twice gives
-
-**S(100k) = 100(S(k) + 9k).**
-
-Thus for positive k the average increases by exactly nine. It is an integer after the change exactly when it was an integer before. This proves both directions of the question in Debapriyay Mukhopadhyay’s entry. See [the identity and equivalence](Sum.lean#L43).
-
 ## [A292684](https://oeis.org/A292684) · At most nine multipliers
 
 M. F. Hasler asks whether more than nine positive multipliers k without trailing zeros can preserve the ratio of N to its suffix s after dropping the first digit. Write kN = d·10^p + r with 1 ≤ d ≤ 9 and 0 < r < 10^p. Equality of the ratios forces r = ks, so k(N−s) = d·10^p.
@@ -26,6 +18,8 @@ Two multipliers with the same d must differ by a factor of 10 to an integer powe
 
 [Nine.A292684](Nine.lean#L67) bounds every duplicate-free list of valid multipliers. It allows any fixed s, so it also covers the required suffix and needs no divisibility assumption on N. Nine.sharp supplies the example. This answers [A292685](https://oeis.org/A292685) as well, counted once.
 
-## Scope
+## Priority review · 20 December 2026
 
-The questions appear in the OEIS comments. Searches by identifier across the web, GitHub, Zenodo and OpenAlex did not identify earlier answers to these three questions. This is not a priority certificate. In particular, the digit-sum rule follows from a standard block summation. Lean checks the mathematical claims as stated in the files. It cannot establish novelty or OEIS acceptance.
+- **A392057.** [QuantQJ’s 5 December proof](https://github.com/QuantQJ/oeis-proofs/blob/ac8869ced42c90da1d47ec27602f0f201ab84e02/A392057-occurrences/README.md) establishes seven occurrences through 2^505 and explicitly leaves infinitude open. Our result concerns infinitude. We make no claim to the first discovery of a fifth occurrence.
+- **A292684.** Hasler gives the example N = 11 in the original entry. The result here is the universal upper bound. We found no earlier proof of that bound or of infinitude for A392057 in the sources checked. Priority remains provisional.
+- **Correction.** We removed A316312 from this collection. [Asinomás and Henry answered it on 20 May 2021](https://math.stackexchange.com/questions/4145487/). Their identity also implies the converse. Our initial search missed these answers.

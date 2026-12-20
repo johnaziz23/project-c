@@ -2,15 +2,14 @@
 
 Project C uses AI to identify open mathematical problems and develop proofs. This repository publishes the proofs, the reasoning behind them and the Lean files you can use to check them. The problem-selection software stays private.
 
-## Three OEIS questions about digits and binary weight
+## Two OEIS questions about digits and binary weight
 
 | Question | Answer | Lean proof |
 |---|---|---|
 | [A392057](https://oeis.org/A392057) · Does the binary-weight recurrence return to 2 infinitely often? | Yes. An explicit family starts at indices 8192, 2⁵⁹ and 2¹⁰¹⁵. | [Binary.lean](Trio/Binary.lean#L149) |
-| [A316312](https://oeis.org/A316312) · Does appending two zeros preserve digit-sum divisibility? | Yes, in both directions. The average digit sum increases by exactly nine. | [Sum.lean](Trio/Sum.lean#L49) |
 | [A292684](https://oeis.org/A292684) · How many multipliers preserve the ratio after deleting the first digit? | At most nine when trailing zeros are excluded. All nine work for 11. | [Nine.lean](Trio/Nine.lean#L67) |
 
-[Read the three proofs and priority notes](Trio/README.md). To check just these results, run `sh Trio/check.sh` from the repository root with Lean 4.28.0. They require no Mathlib dependencies.
+[Read both proofs and priority notes](Trio/README.md). To check just these results, run `sh Trio/check.sh` from the repository root with Lean 4.28.0. They require no Mathlib dependencies.
 
 ## Rainio’s annulus conjecture
 
