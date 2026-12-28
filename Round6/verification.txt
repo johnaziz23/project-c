@@ -1,0 +1,20 @@
+Lean (version 4.28.0, arm64-apple-darwin24.6.0, commit 7e01a1bf5c70fc6167d49c345d3bf80596e9a79b, Release)
+b93c6dc65b6ef212841f6cdbbc4e1890dc2ccd82da7f3a3321c3b6ef86f1b8a5 ShortBand.lean
+'Chords.excess_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chords.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chords.band_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chords.asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShortBand
+ShortBand PASS
+c38d4c02f248d479ceadaf3337100256dd21fb5377182c142e43e936af250b9e FourierPhase.lean
+'PhaseEuler.equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectral.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'exterior_character' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectral.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectral.inv_plancherel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectral.derivative_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectral.physical_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectral.phase_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Spectral.fixed_magnitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FourierPhase
+FourierPhase PASS

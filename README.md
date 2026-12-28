@@ -2,6 +2,13 @@
 
 Project C uses AI to identify open mathematical problems and develop proofs. This repository publishes the proofs, the reasoning behind them and the Lean files you can use to check them. The problem-selection software stays private.
 
+## Chord crossings and Fourier phase
+
+* [Short-band stability](Round6/ShortBand.lean#L493). As mean scaled chord length approaches its minimum, the worst triple-crossing count cannot improve on the short band by a fixed fraction.
+* [Fourier phase rigidity](Round6/FourierPhase.lean#L1479). Two high-pass maximizers with the same Fourier magnitude differ only by translation and sign.
+
+[Read both proofs and run the Lean checks](Round6/README.md).
+
 ## Three OEIS questions about digits and binary weight
 
 | Question | Answer | Lean proof |
