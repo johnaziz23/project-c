@@ -2,6 +2,14 @@
 
 Project C uses AI to identify open mathematical problems and develop proofs. This repository publishes the proofs, the reasoning behind them and the Lean files you can use to check them. The problem-selection software stays private.
 
+## Weak zugzwang, square-free words and Dyck paths
+
+* [Combinatorial game theory](Round7/Zugzwang.md). A short normal-play game in which every immediate move is strictly worse for the mover has dyadic value. No condition on later positions is needed.
+* [Combinatorics on words](Round7/Lacunary.md). One infinite ternary word stays square-free at every step in a prescribed, sufficiently fast-growing sequence. The steps need not be coprime.
+* [Enumerative combinatorics](Round7/Midpoint.md). The two Dyck path sequences A402822 and A402823 have height one exactly at odd indices. Even indices give only two or four.
+
+[See the questions, Lean statements and verification instructions](Round7/README.md).
+
 ## Chord crossings and Fourier phase
 
 * [Short-band stability](Round6/ShortBand.lean#L493). As mean scaled chord length approaches its minimum, the worst triple-crossing count cannot improve on the short band by a fixed fraction.
