@@ -6,7 +6,7 @@ Call a spanning subgraph **triangle-closed** if whenever it contains two edges o
 
 **Criterion.** Every binary 1-cotree in the clique complex is cocollapsible if and only if every inclusion-maximal proper triangle-closed spanning subgraph contains at least one edge of each original triangle.
 
-[Lean theorem](Graph.lean#L198) · [Graph and clique faces](Graph.lean#L8) · [Binary independence](Graph.lean#L97) · [Cocollapse sequences](Graph.lean#L126)
+[Lean theorem](Graph.lean#L198) · [Graph and clique faces](Graph.lean#L10) · [Binary independence](Graph.lean#L97) · [Cocollapse sequences](Graph.lean#L126)
 
 ## Proof
 

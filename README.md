@@ -2,6 +2,12 @@
 
 Project C uses AI to identify open mathematical problems and develop proofs. This repository publishes the proofs, the reasoning behind them and the Lean files you can use to check them. The problem-selection software stays private.
 
+## A nonnormal Qf-space
+
+Every subset in this Tychonoff space is a countable union of zero sets, yet two disjoint closed sets cannot be separated by disjoint open neighborhoods. [Read the construction and check the Lean proof](Round8/Fan/README.md).
+
+[Run all three Round 8 checks](Round8/README.md).
+
 ## Cotrees in clique complexes
 
 Which graphs allow every binary 1-cotree to be restored by cocollapses? [A criterion using maximal triangle-closed spanning subgraphs](Round8/Cotrees/README.md) answers Draganov’s classification question.

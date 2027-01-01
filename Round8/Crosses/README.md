@@ -2,7 +2,7 @@
 
 **At n = 17.** Casselgren and Eriksson [list 5 through 18 as unknown after Corollary 3.4](https://arxiv.org/pdf/2509.13913#page=8). The value is 3 for 5 through 16, and 4 for 17 and 18. The proof also recovers the neighboring known bounds.
 
-[Proof and 17-row certificate](Paper.md) · [Definitions](Threshold.lean#L7) · [Lean theorem](Threshold.lean#L166)
+[Proof and 17-row certificate](Paper.md) · [Definitions](Threshold.lean#L10) · [Lean theorem](Threshold.lean#L166)
 
 Each edge of the complete bipartite graph has a pair of forbidden local colors, one at each endpoint. A coloring must avoid matching both ends of any such pair. The chromatic number is the least positive palette size that works for every assignment of forbidden pairs.
 
