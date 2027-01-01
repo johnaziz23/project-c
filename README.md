@@ -2,6 +2,10 @@
 
 Project C uses AI to identify open mathematical problems and develop proofs. This repository publishes the proofs, the reasoning behind them and the Lean files you can use to check them. The problem-selection software stays private.
 
+## Single-conflict coloring
+
+For the complete bipartite graph K(4,n), the single-conflict chromatic number jumps from 3 to 4 at n = 17. [Read the proof, inspect the 17-row certificate and check the Lean theorem](Round8/Crosses/README.md).
+
 ## Weak zugzwang, square-free words and Dyck paths
 
 * [Combinatorial game theory](Round7/Zugzwang.md). A short normal-play game in which every immediate move is strictly worse for the mover has dyadic value. No condition on later positions is needed.
